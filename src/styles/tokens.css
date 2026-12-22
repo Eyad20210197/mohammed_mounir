@@ -1,0 +1,63 @@
+:root {
+  /* Core Brand Palette — Strictly from mohammed_mounir_nubian_brand_identity.md */
+  --color-nile-night: #0b1418;
+  --color-nile-blue: #123947;
+  --color-desert-ochre: #d19a54;
+  --color-nubian-cream: #f2e7d6;
+  --color-clay-red: #b24d3e;
+  --color-palm-green: #6f8f7e;
+
+  /* Functional Tokens */
+  --color-bg-primary: #0b1418;
+  --color-bg-surface: #123947;
+  --color-bg-surface-subtle: #10252c;
+
+  --color-text-primary: #f2e7d6;
+  --color-text-secondary: #c9c0b2;
+  --color-text-muted: #9dada9;
+
+  --color-accent-primary: #d19a54;
+  --color-accent-primary-hover: #dfa962;
+  --color-accent-clay: #b24d3e;
+  --color-accent-palm: #6f8f7e;
+
+  --color-border-subtle: #36515a;
+  --color-focus: #f2e7d6;
+
+  /* Typography */
+  --font-ar-display: "Alexandria", sans-serif;
+  --font-ar-ui: "IBM Plex Sans Arabic", sans-serif;
+  --font-en-display: "Cormorant Garamond", Georgia, serif;
+  --font-en-ui: "IBM Plex Sans", sans-serif;
+
+  /* Spacing (4px base unit) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Brand Radius Tokens (prefixed to avoid overriding Tailwind v4 rounded-xl utilities) */
+  --brand-radius-sm: 8px;
+  --brand-radius-md: 12px;
+  --brand-radius-lg: 20px;
+  --brand-radius-xl: 28px;
+  --brand-radius-full: 999px;
+
+  /* Motion */
+  --motion-fast: 150ms;
+  --motion-normal: 250ms;
+  --motion-slow: 450ms;
+  --motion-cinematic: 1000ms;
+
+  /* Persistent Global Player Geometry */
+  --player-height-desktop: 88px;
+  --player-height-mobile: 80px;
+}
